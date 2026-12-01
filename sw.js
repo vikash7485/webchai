@@ -1,10 +1,10 @@
-/* WebChai service worker: makes the site installable and usable offline. */
-const CACHE = 'webchai-v1';
+/* Brew & Boost service worker: makes the site installable and usable offline. */
+const CACHE = 'brewnboost-v2';
 const CORE = [
   '/',
   '/index.html',
-  '/styles.css?v=11',
-  '/script.js?v=11',
+  '/styles.css?v=14',
+  '/script.js?v=12',
   '/favicon.svg',
   '/manifest.webmanifest',
   '/icons/icon-192.png',

@@ -397,7 +397,7 @@
     const showInstalled = () => {
       installBtn.hidden = true;
       appCard.classList.add('is-installed');
-      hint.textContent = '✓ WebChai is installed on this device.';
+      hint.textContent = '✓ Brew & Boost is installed on this device.';
     };
 
     if (isStandalone) {

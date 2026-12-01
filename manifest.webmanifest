@@ -1,7 +1,7 @@
 {
-  "name": "WebChai | Web design & white-label studio",
-  "short_name": "WebChai",
-  "description": "Websites for businesses worldwide and white-label web development for agencies.",
+  "name": "Brew & Boost | Websites, Meta ads & white-label",
+  "short_name": "Brew & Boost",
+  "description": "Websites and Meta ads for businesses worldwide, plus white-label web development for agencies.",
   "start_url": "/?source=app",
   "scope": "/",
   "display": "standalone",
