@@ -340,8 +340,8 @@
     const isAgency = value('audience') === 'Agency';
     const lines = [
       isAgency
-        ? "Hi Vikash, I run an agency and I'm interested in white-label web development."
-        : "Hi Vikash, I'd like to discuss a website project.",
+        ? "Hi Bikku, I run an agency and I'm interested in white-label web development."
+        : "Hi Bikku, I'd like to discuss a website project.",
       '',
       `Name: ${name}`
     ];

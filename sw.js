@@ -1,10 +1,10 @@
 /* Brew & Boost service worker: makes the site installable and usable offline. */
-const CACHE = 'brewnboost-v3';
+const CACHE = 'brewnboost-v4';
 const CORE = [
   '/',
   '/index.html',
   '/styles.css?v=15',
-  '/script.js?v=15',
+  '/script.js?v=16',
   '/favicon-32.png',
   '/manifest.webmanifest',
   '/icons/icon-192.png',
